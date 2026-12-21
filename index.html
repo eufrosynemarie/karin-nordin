@@ -182,6 +182,11 @@
     .chip { font-size: 14px; font-weight: 600; border: 2px solid var(--ink); border-radius: 999px; padding: 5px 12px 4px; background: var(--paper); }
     .chip small { font-weight: 500; color: var(--muted); font-size: 12px; margin-left: 4px; }
     .chip--hi { background: var(--lime); }
+    .areas { margin-top: clamp(30px, 5vw, 56px); }
+    .areas h3, .tools__grid h3 { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 14px; }
+    .areas ol { list-style: none; counter-reset: a; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(20px, 3vw, 36px); }
+    .areas li { counter-increment: a; display: flex; gap: 14px; align-items: baseline; border-bottom: 1.5px solid rgba(18,18,18,.2); padding: 14px 0; font-family: var(--display); font-weight: 800; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.15; letter-spacing: -0.01em; }
+    .areas li::before { content: counter(a, decimal-leading-zero); font-family: var(--sans); font-weight: 600; font-size: 13px; background: var(--lime); border: 2px solid var(--ink); border-radius: 999px; padding: 2px 8px; flex: none; }
     .langs { margin-top: 18px; display: grid; gap: 4px; font-size: 15px; }
     .langs b { display: inline-block; min-width: 78px; }
 
@@ -214,7 +219,7 @@
 
     /* ---------- responsive ---------- */
     @media (max-width: 980px) {
-      .tools__grid { grid-template-columns: repeat(2, 1fr); }
+      .tools__grid, .areas ol { grid-template-columns: repeat(2, 1fr); }
       .row__body { padding-left: 0; }
       .row summary { grid-template-columns: 1fr auto; }
       .row__when { grid-column: 1 / -1; }
@@ -238,7 +243,7 @@
       .bar__name { font-size: 16px; padding: 5px 12px 4px; }
       #barSection, .bar__nav .arr { display: none; }
       .bar__nav a { font-size: 13px; padding: 7px 12px; }
-      .tools__grid { grid-template-columns: 1fr; }
+      .tools__grid, .areas ol { grid-template-columns: 1fr; }
       .meta { grid-template-columns: 96px 1fr; }
       .project__media { aspect-ratio: 1 / 1; }
       .shot--a { width: 88%; }
@@ -275,7 +280,7 @@
 
       <div class="hero__grid">
         <div>
-          <p class="hero__lede">Pedagogy, instructional design and agentic AI. I build digital learning experiences, prototypes and <em>systems from the ground up.</em></p>
+          <p class="hero__lede">Pedagogy, marketing operations and agentic AI. I build learning experiences, marketing infrastructure and <em>systems from the ground up.</em></p>
           <p class="hero__motto">Curious, hands-on, always building.</p>
           <a class="btn" href="#work">See what I've built <span aria-hidden="true">↓</span></a>
         </div>
@@ -292,8 +297,8 @@
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>Instructional design<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
-        <span>Instructional design<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
+        <span>Instructional design<i>✦</i></span><span>Marketing operations<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
+        <span>Instructional design<i>✦</i></span><span>Marketing operations<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
       </div>
     </div>
 
@@ -365,10 +370,10 @@
           <p class="about__quote">Building, creating and working closely with people.</p>
         </div>
         <div class="letter reveal">
-          <p>Hi, I'm Karin, and I work where pedagogy, instructional design and AI meet. What I love most is taking something complex or abstract and making it <em>concrete, useful and genuinely fun</em> for real people.</p>
-          <p>Instructional design is the heart of what I do, and I've built education programs from the ground up. At SSE Executive Education I helped rebuild Projektledning (Project Management) and several other executive programs for senior audiences at large companies. Today, at GAIN Sweden, a small foundation, I do a bit of everything. I design our programs and digital learning experiences and produce the material, I implemented our LMS, and I built our HubSpot CRM from scratch, including its structure, pipelines, integrations and automations. I also built our university program on investment management and banking, and I keep developing it and deep diving into the subject myself, so that both the online content and the live sessions really give students what they need to understand the investment management profession.</p>
-          <p>My path into digital learning started in 2020, teaching and coaching student athletes at a college in the US. When the pandemic moved everything online overnight, I got hooked on how structure, pedagogy and tools shape the way people actually learn.</p>
-          <p>Somewhere along the way I also became a bit of an AI addict (aren't we all, at our best?). I'm curious and hands-on, and AI is now woven into how I work. I use it every day, mostly Claude Code for the automations and workflows that make everything around me run smoother, and Claude Design for the visual side of the work. I've started working with Cursor more and more too, and I'm teaching myself to build apps and to bring Cowork into everyday work in a secure way, handling sensitive data and protecting student and CRM information. At GAIN I lead how we use AI and train both our Swedish team and our colleagues at GAIN UK.</p>
+          <p>Hi, I'm Karin. I work where pedagogy, marketing operations and AI meet, and I'm happiest when I get to build the thing myself. What I love most is taking something complex or abstract and making it <em>concrete, useful and genuinely fun</em> for real people.</p>
+          <p>Instructional design is where I started. My path into digital learning began in 2020, teaching and coaching student athletes at a college in the US. When the pandemic moved everything online overnight, I got hooked on how structure, pedagogy and tools shape the way people actually learn. At SSE Executive Education I went on to help rebuild Projektledning (Project Management) and several other executive programs for senior audiences at large companies.</p>
+          <p>Today, at GAIN Sweden, a small foundation, I'm responsible for our digital infrastructure. On the systems side that means our CRM, our LMS, our ATS for applications, and Cohort, a company OS I designed and built from scratch. On the marketing side it means marketing operations, everything behind the campaigns: marketing automation and email flows, data collection, audience segmentation, Meta Ads, and GEO, so that GAIN is visible when people search through AI tools. I still design our programs too, including our university program on investment management and banking, and I keep deep diving into the subject myself so the online content and the live sessions really give students what they need.</p>
+          <p>Somewhere along the way I also became a bit of an AI addict (aren't we all, at our best?). AI is woven into how I work. I use Claude Code every day for the automations, integrations and internal tools that make everything around me run smoother, and Claude Design for the visual side. Outside GAIN I've built dotstack, a company OS for teams of 10 to 200. I'm bringing Cowork into everyday work in a secure way, handling sensitive data and protecting student and CRM information, and at GAIN I lead how we use AI and train both our Swedish team and our colleagues at GAIN UK.</p>
           <p>It's a smaller part of my working hours, but one that is a lot of fun: I lecture at upper secondary schools around Stockholm, talking about finance and how to analyze a company, and teaching students to use AI to build UF companies that solve real problems. That mix of building, creating and working closely with people is exactly where I'm at my best. I like taking initiative and trying things I haven't done before, and honestly, that's usually when I feel I've made the most difference.</p>
           <p class="sign">Best,<br>Karin</p>
         </div>
@@ -386,8 +391,11 @@
         <details class="row reveal" open>
           <summary><span class="row__when">Mar 2025 – Present</span><span class="row__org">GAIN Sweden<span class="row__role">Program, Project &amp; Partnership Manager</span></span><span class="row__toggle" aria-hidden="true">+</span></summary>
           <div class="row__body">
-            <p>Leading the digital transformation of program operations, including the design and implementation of CRM and LMS infrastructure and the development and adoption of AI-enabled workflows across the organization.</p>
+            <p>Responsible for the organization's digital infrastructure and technical ecosystem, with overall ownership of marketing operations, system development, automation and data-driven processes. Leading the digital transformation of program operations and the adoption of AI-enabled workflows across the organization.</p>
             <ul>
+              <li><b>Marketing operations:</b> runs the technical backend of marketing, including marketing automation, email flows, data collection, audience segmentation, Meta Ads and GEO (Generative Engine Optimization) for visibility in AI-driven search.</li>
+              <li><b>Systems built from scratch:</b> independently designed and built systems from the ground up, including Cohort, the organization's company OS, with automated workflows, AI-driven features, system integrations and data handling, built for scale and efficiency.</li>
+              <li><b>CRM, ATS &amp; company OS:</b> responsible for developing, implementing and integrating the organization's CRM, company OS, ATS and LMS.</li>
               <li><b>Digital learning &amp; LMS:</b> leads evaluation, procurement, integration and management of LMS platforms, designing structured digital learning environments focused on pedagogical e-learning solutions, including instructional design, webinars, blended learning and online evaluations.</li>
               <li><b>CRM strategy &amp; implementation:</b> leads CRM strategy and implementation, including evaluation, procurement, budgeting and integration, building automated workflows and data structures to support marketing, admissions, alumni and stakeholder management.</li>
               <li><b>Instructor &amp; partnerships:</b> works closely with industry mentors, lecturers, board members, sponsors and external partners to ensure program relevance and quality.</li>
@@ -493,6 +501,20 @@
         <div class="reveal">
           <p class="label">Skills &amp; fun facts</p>
           <h2 class="h-xl">The toolkit <span class="ital">&amp; how I work</span></h2>
+        </div>
+        <div class="areas reveal">
+          <h3>Core competencies</h3>
+          <ol>
+            <li>Marketing Operations &amp; Marketing Automation</li>
+            <li>Digital Infrastructure &amp; System Architecture</li>
+            <li>CRM &amp; Customer Data Management</li>
+            <li>Meta Ads &amp; AI Search Optimization (GEO)</li>
+            <li>AI Implementation &amp; Agentic AI</li>
+            <li>Workflow Automation &amp; System Integrations</li>
+            <li>Full-stack Development &amp; Internal Business Systems</li>
+            <li>ATS &amp; Learning Management Systems (LMS)</li>
+            <li>Data Collection, Analytics &amp; Reporting</li>
+          </ol>
         </div>
         <div class="tools__grid">
           <div class="reveal">
