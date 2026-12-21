@@ -4,3 +4,6 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+.env*
+!.env.example
+.claude/

@@ -1,8 +1,17 @@
 # karin-nordin
 
-A self-contained static site — the whole page is a single file, `index.html`,
-with no build step and no backend. Hosted on Vercel, which auto-deploys on every
-push to `main`.
+Karin's personal CV site. A static page with no build step: `index.html` holds
+the markup, styles and the little script there is, `img/` the portrait and the
+project screenshots, and `fonts/` the three self-hosted typefaces (Agrandir for
+display, Familjen Grotesk for text, Lora italic for accents). Hosted on Vercel,
+which auto-deploys on every push to `main`.
+
+To preview locally, serve the folder rather than opening the file, since the
+fonts and images load from root paths:
+
+```
+python -m http.server 8123 --bind 127.0.0.1
+```
 
 ## Link tracking
 
