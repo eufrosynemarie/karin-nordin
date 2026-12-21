@@ -162,8 +162,8 @@
     .row[open] .row__toggle { transform: rotate(45deg); }
     .row__body { padding: 0 0 30px 214px; max-width: 980px; }
     .row__body > p { font-family: var(--serif); font-style: italic; font-size: 19px; margin-bottom: 16px; max-width: 60ch; }
-    .row__body ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; }
-    .row__body li { font-size: 15.5px; line-height: 1.5; padding-left: 18px; position: relative; }
+    .row__body ul { list-style: none; columns: 2; column-gap: 32px; }
+    .row__body li { break-inside: avoid; margin-bottom: 14px; font-size: 15.5px; line-height: 1.5; padding-left: 18px; position: relative; }
     .row__body li::before { content: ''; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--ink); border-radius: 50%; }
     .row__body li b { font-weight: 700; }
 
@@ -236,7 +236,7 @@
       .project:nth-of-type(even) .project__media { order: 0; }
       .project__media { min-height: 0; aspect-ratio: 1 / .82; }
       .about__aside { position: static; }
-      .row__body ul { grid-template-columns: 1fr; }
+      .row__body ul { columns: 1; }
       .contact__meta { grid-template-columns: 1fr; }
     }
     @media (max-width: 520px) {
@@ -488,8 +488,13 @@
             <p class="note">Student athlete, Women's Soccer, goalkeeper.</p>
           </div>
           <div class="edu__item reveal">
-            <p class="label">2012 – 2015 · 2012 – 2014</p>
-            <h3>Associate of Arts (AA), Communication Studies · Associate of Arts (AA), Marketing</h3>
+            <p class="label">2012 – 2015</p>
+            <h3>Associate of Arts (AA), Communication Studies</h3>
+            <p class="where">Santa Barbara City College</p>
+          </div>
+          <div class="edu__item reveal">
+            <p class="label">2012 – 2014</p>
+            <h3>Associate of Arts (AA), Marketing</h3>
             <p class="where">Santa Barbara City College</p>
             <p class="note">Phi Theta Kappa · Beta Gamma Upsilon.</p>
           </div>
