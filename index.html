@@ -97,7 +97,9 @@
     .hero__photo .oval { position: absolute; left: -70px; top: 70px; z-index: 3; }
 
     /* curved hand-off between colour blocks */
-    .curve { display: block; width: 100%; height: clamp(40px, 7vw, 110px); margin-block: -1px; background: var(--pink); fill: var(--cream); }
+    .curve { display: block; width: 100%; height: clamp(84px, 13.9vw, 220px); margin-block: -1px; background: var(--pink); }
+    .curve__lime { fill: var(--lime); }
+    .curve__cream { fill: var(--cream); }
 
     /* ---------- section frame ---------- */
     section { position: relative; }
@@ -288,7 +290,7 @@
       </div>
     </section>
 
-    <svg class="curve" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 Q720 -90 1440 110 Z"/></svg>
+    <svg class="curve" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="curve-blend" filterUnits="userSpaceOnUse" x="-100" y="-60" width="1640" height="460"><feGaussianBlur stdDeviation="0 16"/></filter></defs><path class="curve__lime" d="M0 110 Q720 -90 1440 110 V220 H0 Z"/><path class="curve__cream" filter="url(#curve-blend)" d="M-100 190 L0 165 Q720 -35 1440 165 L1540 190 V400 H-100 Z"/></svg>
 
     <!-- WORK -->
     <section class="work" id="work" data-section="Work">
