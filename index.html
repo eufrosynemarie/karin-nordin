@@ -97,14 +97,7 @@
     .hero__photo .oval { position: absolute; left: -70px; top: 70px; z-index: 3; }
 
     /* curved hand-off between colour blocks */
-    .curve { display: block; width: 100%; height: clamp(40px, 7vw, 110px); }
-
-    /* ---------- marquee ---------- */
-    .marquee { background: var(--lime); border-block: 2.5px solid var(--ink); overflow: hidden; padding: 14px 0; }
-    .marquee__track { display: flex; width: max-content; animation: slide 38s linear infinite; }
-    .marquee__track span { font-family: var(--display); font-weight: 800; font-size: clamp(20px, 2.6vw, 34px); text-transform: uppercase; letter-spacing: -0.01em; white-space: nowrap; padding-right: .6em; }
-    .marquee__track span i { font-style: normal; padding-left: .6em; }
-    @keyframes slide { to { transform: translateX(-50%); } }
+    .curve { display: block; width: 100%; height: clamp(40px, 7vw, 110px); margin-block: -1px; background: var(--pink); fill: var(--cream); }
 
     /* ---------- section frame ---------- */
     section { position: relative; }
@@ -254,7 +247,6 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .marquee__track { animation: none; }
       .js .reveal { opacity: 1; transform: none; transition: none; }
       * { transition: none !important; }
     }
@@ -296,12 +288,7 @@
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Instructional design<i>✦</i></span><span>Marketing operations<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
-        <span>Instructional design<i>✦</i></span><span>Marketing operations<i>✦</i></span><span>Agentic AI<i>✦</i></span><span>Learning platforms<i>✦</i></span><span>CRM from scratch<i>✦</i></span><span>Program design<i>✦</i></span><span>Prototypes<i>✦</i></span><span>Teaching<i>✦</i></span>
-      </div>
-    </div>
+    <svg class="curve" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 Q720 -90 1440 110 Z"/></svg>
 
     <!-- WORK -->
     <section class="work" id="work" data-section="Work">
